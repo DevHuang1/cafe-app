@@ -3,6 +3,7 @@ import { useState } from 'react';
 import FeaturedMenu from "@/components/Cart/FeaturedMenu";
 import CategoryFilter from "@/components/Menu/CategoryFilter";
 import SearchBar from "@/components/Menu/SearchBar";
+import MenuList from "@/components/Menu/MenuList";
 
 export default function MenuPage() {
   const [activeCategory, setActiveCategory] = useState('All');
@@ -82,6 +83,8 @@ export default function MenuPage() {
             activeCategory={activeCategory}
             searchTerm={searchTerm}
           />
+
+          <MenuList />
         </main>
       </div>
 
